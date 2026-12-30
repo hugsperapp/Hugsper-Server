@@ -1,0 +1,15 @@
+node_modules/
+dist/
+data/
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.p8
+*.pem
+*.key
+server-key
+data-key
+settings.json
