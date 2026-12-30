@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'self'">
+<title>Connect a phone</title>
+<style>
+  body { margin: 0; padding: 28px; font: 14px/1.45 system-ui, sans-serif; color: #fbeee6; background: linear-gradient(150deg, #4a1230, #1b0a14 60%); text-align: center; min-height: 100vh; box-sizing: border-box; user-select: none; }
+  h1 { font: 600 22px Georgia, serif; margin: 0 0 18px; }
+  img { width: 240px; height: 240px; padding: 12px; background: #fff; border-radius: 18px; }
+  button { font: 600 14px system-ui, sans-serif; color: #fff; background: #c8234f; border: 0; border-radius: 22px; padding: 12px 26px; margin: 6px 0; }
+  button:focus-visible { outline: 3px solid #fbc06d; }
+  small { color: #d9bfb6; display: block; font-size: 13px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<h1>Connect a phone</h1>
+<div id="ready" hidden>
+  <img id="code" alt="Connect code">
+  <p>Scan this with the iPhone camera, then open it in Hugsper. The watch follows its iPhone.</p>
+  <button id="copy">Copy Link</button>
+  <small id="note"></small>
+</div>
+<p id="waiting">Start the server first.</p>
+<script src="connect.js"></script>
+</body>
+</html>
