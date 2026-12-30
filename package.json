@@ -1,0 +1,66 @@
+{
+  "name": "hugsper-server",
+  "productName": "Hugsper Server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Run your own server for Hugsper, on macOS, Windows, or Linux.",
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test --test-concurrency=2 \"test/*.test.js\"",
+    "app": "electron .",
+    "build": "electron-builder",
+    "link": "node src/link.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "build": {
+    "appId": "app.hugsper.server",
+    "productName": "Hugsper Server",
+    "files": [
+      "src/**",
+      "desktop/**",
+      "LICENSE",
+      "package.json"
+    ],
+    "icon": "desktop/icons/app.png",
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.lifestyle",
+      "target": [
+        "dmg"
+      ],
+      "extendInfo": {
+        "LSUIElement": true
+      },
+      "identity": "-",
+      "hardenedRuntime": false
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Network",
+      "maintainer": "Hugsper"
+    },
+    "publish": null
+  }
+}
